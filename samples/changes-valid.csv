@@ -1,0 +1,5 @@
+column,current,base,published_pct,ci_halfwidth,star
+us_total,1300,1200,8.3,9.0,*
+us_1unit,1300,1200,8.3,5.0,
+us_5plus,1300,1200,8.3,8.3,*
+ne_total,X,1200,8.3,5.0,

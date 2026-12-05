@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+if find . -type d -name __pycache__ -print | grep -q .; then
+    echo 'Unexpected __pycache__ directory' >&2
+    exit 1
+fi
+python3 -B -m unittest discover -s tests -v
+if find . -type d -name __pycache__ -print | grep -q .; then
+    echo 'Unexpected __pycache__ directory' >&2
+    exit 1
+fi

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nrc-table-check"
+version = "0.1.0"
+description = "Offline consistency checker for U.S. Census New Residential Construction (NRC) permits, starts, and completions CSV tables."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+keywords = ["census", "housing", "residential-construction", "nrc", "csv", "validation", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+nrc-table-check = "nrc_table_check.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/nrc-table-check"
+Repository = "https://github.com/bde-labs/nrc-table-check"
+Issues = "https://github.com/bde-labs/nrc-table-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["nrc_table_check*"]
